@@ -25,5 +25,6 @@ runout_gcode: PAUSE
 switch_pin: !PC2
 ```
 
-# TODO: Filament runout sensors
+# TODO: Firmware retraction
+Enables changing retraction settings mid-print!
 https://www.youtube.com/watch?v=T4N59u4wm-Y
