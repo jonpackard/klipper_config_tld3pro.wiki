@@ -25,3 +25,5 @@ runout_gcode: PAUSE
 switch_pin: !PC2
 ```
 
+# TODO: Filament runout sensors
+https://www.youtube.com/watch?v=T4N59u4wm-Y
