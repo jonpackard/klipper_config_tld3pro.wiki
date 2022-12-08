@@ -1,5 +1,27 @@
 Welcome to the klipper_config_tld3pro wiki!
 
+# TODO: Fix dual extruder pre-heating
+I'm having trouble getting the 2nd exrtuder to pre-heat automatically...
+
+```
+20:32:51  File opened:Calibration_Target_PETG.gcode Size:386755
+20:32:51  File selected
+20:35:15  echo: Selecting tool T0
+20:35:15  // Extruder extruder already active
+20:35:15  echo: Lefttmost extruder X-direction movement range not yet set, setting it now
+20:35:15  echo: Setting leftmost extruder x-axis origin
+20:35:15  echo: Extruder1 temperature target: 0.0
+20:35:15  echo: X origin for left head will be set to 0 mm from left end of bed
+20:35:15  echo: Xoffset will be set to: 0
+20:36:04  echo: Selecting tool T1
+20:36:04  echo: Parking the leftmost extruder
+20:36:05  // Activating extruder extruder1
+20:36:05  // Extrude below minimum temp
+// See the 'min_extrude_temp' config option for details
+20:36:05  !! Extrude below minimum temp
+```
+
+
 # TODO: Filament runout sensors
 I need to figure out which pin to use
 
