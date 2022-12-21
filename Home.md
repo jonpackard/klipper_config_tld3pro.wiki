@@ -1,6 +1,8 @@
 Welcome to the klipper_config_tld3pro wiki!
 
-# TODO: Fix dual extruder pre-heating
+# FIXED: Fix dual extruder pre-heating
+_Solution: Added `M109 S{temperature}` to my tool change gcode, before purging._
+
 I'm having trouble getting the 2nd exrtuder to pre-heat automatically...
 
 ```
