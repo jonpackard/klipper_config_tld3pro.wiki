@@ -1,5 +1,16 @@
 Welcome to the klipper_config_tld3pro wiki!
 
+# Firmware installation
+```
+Check the box for "Enable extra low-level configuration options.
+Micro-controller Architecture (Atmega AVR)
+Processor model (atmega2560)
+Processor speed (16Mhz)
+Communication interface (UART0)
+(250000) Baud rate for serial port
+GPIO pins to set at micro-controller startup (none)
+```
+
 # FIXED: Fix dual extruder pre-heating
 _Solution: Added `M109 S{temperature}` to my tool change gcode, before purging._
 
